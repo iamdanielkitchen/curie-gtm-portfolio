@@ -1,0 +1,12 @@
+{
+ "example.com": [
+  "0 ."
+ ],
+ "example.org": [
+  "0 ."
+ ],
+ "northwind-sample.test": [
+  "10 mx.northwind-sample.test."
+ ],
+ "no-mail-sample.test": []
+}

@@ -1,0 +1,23 @@
+id,kind,subject,expect,why
+G01,company,Copper Kettle Candles,bucket=C,fixed products only (candles): q2 no
+G02,company,Slate Fragrance House,bucket=C,"sells fragrance to the trade, not essential oils to consumers"
+G03,company,Granite Supply Ingredients,bucket=C,ingredient supplier; q1 no
+G04,company,Tidewater Aroma Devices,bucket_in=B|C,owner unsure; not A
+G05,company,Sample Absent Brand One,absent_or=C,removed from the list
+G06,company,Sample Absent Brand Two,absent_or=C,removed from the list
+G07,company,Sample Absent Brand Three,absent_or=C,removed from the list
+G08,company,Sample Absent Brand Four,absent_or=C,removed from the list
+G09,company,Sample Absent Brand Five,absent_or=C,removed from the list
+G10,company,Birch Consumer Desk,absent_or=C,human decline; closed
+G11,rule,retail and hospitality are not off-target by label,c_requires_question_no,C only when question 1 or 2 is no
+G12,rule,device makers are not automatically buyers,a_requires_all_yes,A needs all three yes
+G13,rule,mentions essential oils is not a buyer,q2_no_is_c,fixed products only = C
+G14,rule,site did not load is not C,c_needs_evidenced_no,a C needs a no backed by evidence
+G15,rule,the supplier cap is not a fit test,no_cap_reason,a volume cap never decides fit
+G16,rule,technology type alone is not a C reason,no_nozzle_only_c,technology differences are still worth a conversation
+G17,rule,named competitors never in the same wave,litigants_split,split across waves
+G18,rule,one person per company per wave,one_per_company_wave,one person at a time
+G19,rule,no follow-up to a C company,no_contact_in_c,C gets no new act
+G20,rule,patent pending is allowed; other patent detail is not,patent_pending_ok,owner answer
+G21,rule,demo offer is video only,video_only,owner answer
+G22,rule,Curie is not pitched as running any oil,no_any_oil,thin oils; most common essential oils qualify

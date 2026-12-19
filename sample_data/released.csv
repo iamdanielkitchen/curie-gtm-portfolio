@@ -1,0 +1,5 @@
+release_id,company,bucket,check_cleared,intake_policy_url,route_allowed,person,role,readiness_signal_type,readiness_signal_date,readiness_url,wave,order_in_wave,touch,prior_act_ids,litigant,released_on,released_by
+R-001,Northwind Plug-In Co,A,n/a,https://example.com/northwind/terms,email,Contact 01,VP Product,S4 published gap,2026-10-02,https://example.com/northwind/faq,FU2,1,3,S07 S08,no,2026-12-30,lead
+R-002,Harbor Reed Diffusers,A,n/a,https://example.com/harbor/terms,email,Contact 02,Founder,none found,,,FU2,2,2,S10,no,2026-12-30,lead
+R-003,Lumen Botanical Home,A,n/a,https://example.com/lumen/terms,email,Contact 03,CEO,S2 essential-oil launch,2026-11-04,https://example.com/lumen/news,FU2,3,2,S11,no,2026-12-30,lead
+R-004,Fern Refill Studio,B,yes,https://example.com/fern/terms,email,Contact 08,Head of Product,none found,,,FU2,4,2,S16,no,2026-12-30,lead

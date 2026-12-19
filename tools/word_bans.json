@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-13",
+  "note": "Lint subject + body. 'essential oils' is allowed. 'patent pending' is allowed; other patent detail is not.",
+  "allow_substrings": ["essential oil", "essential oils"],
+  "fail_patterns": [
+    {"id": "patent", "regex": "\\bpatents?\\b(?!\\s*[- ]?pending)|\\bpatent[- ]?pending\\s+(?:status|number|no\\.?|claims?)\\b|\\bprovis\u0069onal\\b"},
+    {"id": "banned-descriptor-1", "regex": "\\bgen\\u0065ric\\b"},
+    {"id": "banned-descriptor-2", "regex": "\\bwat\\u0065rless\\b"},
+    {"id": "healing", "regex": "\\bhealings?\\b|\\bwellness\\b|\\btherapeutic\\b|\\btherapy\\b|\\baromatherapy\\b"},
+    {"id": "medical", "regex": "\\bmedical\\b|\\bclinical\\b"},
+    {"id": "deal-structure", "regex": "\\blic\u0065n[cs](?:e[sd]?|ing)\\b"},
+    {"id": "price", "regex": "\\$[0-9]|\\b(?:usd|dollars?|pricing|price|priced|valuation)\\b"},
+    {"id": "ip-terms", "regex": "\\bintellectual property\\b|\\bterms of service\\b|\\bwebsite terms\\b"},
+    {"id": "video-only", "regex": "\\bin[- ]person\\b|\\bbring (?:the|a) unit\\b|\\bvisit (?:you|your)\\b|\\b(?:ship|send|mail)(?:ing)? (?:you )?(?:a|the) (?:unit|sample|prototype)\\b"},
+    {"id": "any-oil", "regex": "\\bany (?:essential )?oils?\\b|\\bevery oil\\b|\\ball (?:essential )?oils\\b|\\bwhatever oil\\b"}
+  ],
+  "opposite_framing_patterns": [
+    {"id": "eo-opposite", "regex": "essential oils? are not natural fragrance|natural fragrance is not (?:the )?essential"}
+  ]
+}

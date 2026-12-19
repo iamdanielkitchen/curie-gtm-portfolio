@@ -1,0 +1,96 @@
+{
+ "source": "synthetic Linear snapshot after fixes",
+ "issues": [
+  {
+   "id": "CARD-01",
+   "title": "Contact 01 \u00b7 Northwind Plug-In Co",
+   "status": "Waiting",
+   "dueDate": "2027-01-05",
+   "labels": []
+  },
+  {
+   "id": "CARD-02",
+   "title": "Contact 02 \u00b7 Harbor Reed Diffusers",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-03",
+   "title": "Contact 03 \u00b7 Lumen Botanical Home",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-05",
+   "title": "Contact 05 \u00b7 Orchard Scent Systems",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-06",
+   "title": "Contact 06 \u00b7 Bluebird Home Fragrance",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-08",
+   "title": "Contact 08 \u00b7 Fern Refill Studio",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-09",
+   "title": "Contact 09 \u00b7 Tidewater Aroma Devices",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-11",
+   "title": "Contact 11 \u00b7 Granite Supply Ingredients",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-12",
+   "title": "Contact 12 \u00b7 Slate Fragrance House",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-13",
+   "title": "Contact 13 \u00b7 Willow Soap Works",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-16",
+   "title": "Birch Consumer Desk",
+   "status": "Closed \u00b7 no",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-04",
+   "title": "Contact 04 \u00b7 Cedar Mist Devices",
+   "status": "To reach",
+   "dueDate": null,
+   "labels": []
+  },
+  {
+   "id": "CARD-14",
+   "title": "Contact 14 \u00b7 Juniper Extract Co",
+   "status": "Waiting",
+   "dueDate": null,
+   "labels": []
+  }
+ ]
+}

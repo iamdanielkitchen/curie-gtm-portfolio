@@ -1,0 +1,28 @@
+metric,value
+acts,40
+email_sends,38
+companies_contacted,12
+cards_with_acts,12
+companies_human_replied,1
+reply_pct,8.3
+bounces,1
+bounce_pct,2.6
+complaints,0
+fit_bucket:A,7
+fit_bucket:B,3
+fit_bucket:C,30
+segment:brand-home,11
+segment:device-maker,5
+segment:fragrance-house,7
+segment:ingredients,14
+segment:scent-marketing,3
+touch_type:first touch,12
+touch_type:follow-up,28
+experiment_arm:E1-A,3
+experiment_arm:E1-B,4
+experiment_arm:FU1,2
+experiment_arm:pre-E1,31
+channel:email,38
+channel:form,1
+channel:mailed card,1
+crm_sync_conflicts,0

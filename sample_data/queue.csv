@@ -1,0 +1,17 @@
+queue_n,company,category,segment,signal_date,next_person,next_person_role,sequence_step,arm,litigant_wave,status,abc
+1,Northwind Plug-In Co,buyer,device-maker,,Contact 01,VP Product,1,E1-A,,sample,A
+2,Harbor Reed Diffusers,buyer,device-maker,,Contact 02,VP Product,1,E1-B,,sample,A
+3,Lumen Botanical Home,buyer,brand-home,2026-11-20,Contact 03,VP Product,1,E1-A,,sample,A
+4,Cedar Mist Devices,buyer,device-maker,,Contact 04,VP Product,1,,,sample,A
+5,Orchard Scent Systems,buyer,scent-marketing,,Contact 05,VP Product,1,E1-A,L1,sample,A
+6,Bluebird Home Fragrance,buyer,brand-home,2026-11-20,Contact 06,VP Product,1,E1-B,,sample,B
+7,Maple Cartridge Co,buyer,device-maker,,Contact 07,VP Product,1,,,sample,B
+8,Fern Refill Studio,buyer,device-maker,,Contact 08,VP Product,1,,,sample,B
+9,Tidewater Aroma Devices,buyer,device-maker,2026-11-20,Contact 09,VP Product,1,E1-A,L2,sample,B
+10,Copper Kettle Candles,buyer,brand-home,,Contact 10,VP Product,1,,,sample,C
+11,Granite Supply Ingredients,supplier,ingredients,,Contact 11,VP Product,1,E1-A,,sample,C
+12,Slate Fragrance House,supplier,fragrance-house,2026-11-20,Contact 12,VP Product,1,E1-B,,sample,C
+13,Willow Soap Works,buyer,brand-home,,Contact 13,VP Product,1,E1-A,,sample,C
+14,Juniper Extract Co,supplier,ingredients,,Contact 14,VP Product,1,E1-B,,sample,C
+15,Aspen Wax Melts,buyer,brand-home,2026-11-20,Contact 15,VP Product,1,,,sample,C
+16,Birch Consumer Desk,buyer,brand-home,,Contact 16,VP Product,1,E1-B,,sample,C

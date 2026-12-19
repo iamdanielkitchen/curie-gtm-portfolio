@@ -1,0 +1,41 @@
+act_id,date_et,time_et,company,person,channel,address_or_handle,wave,linear_card,outcome,fit_bucket,segment,touch_type,experiment_arm
+S01,2026-11-09,10:18,Orchard Scent Systems,Contact 05,email,contact05@example.com,W1,CARD-05,none,A,scent-marketing,first touch,pre-E1
+S02,2026-11-09,14:05,Tidewater Aroma Devices,Contact 09,email,contact09@example.com,W1,CARD-09,none,B,device-maker,first touch,pre-E1
+H01,2026-11-10,10:00,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,first touch,pre-E1
+H02,2026-11-10,10:01,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,first touch,pre-E1
+H03,2026-11-10,10:02,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,first touch,pre-E1
+H04,2026-11-10,10:03,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,first touch,pre-E1
+H05,2026-11-10,10:04,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,follow-up,pre-E1
+H06,2026-11-10,10:05,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,follow-up,pre-E1
+H07,2026-11-10,10:06,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,follow-up,pre-E1
+H08,2026-11-10,10:07,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,follow-up,pre-E1
+H09,2026-11-10,10:08,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,follow-up,pre-E1
+H10,2026-11-10,10:09,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,follow-up,pre-E1
+H11,2026-11-10,10:10,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,follow-up,pre-E1
+H12,2026-11-10,10:11,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,follow-up,pre-E1
+H13,2026-11-12,10:12,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,follow-up,pre-E1
+H14,2026-11-12,10:13,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,follow-up,pre-E1
+H15,2026-11-12,10:14,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,follow-up,pre-E1
+H16,2026-11-12,10:15,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,follow-up,pre-E1
+H17,2026-11-12,10:16,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,follow-up,pre-E1
+H18,2026-11-12,10:17,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,follow-up,pre-E1
+H19,2026-11-12,10:18,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,follow-up,pre-E1
+H20,2026-11-12,10:19,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,follow-up,pre-E1
+H21,2026-11-12,10:20,Granite Supply Ingredients,Contact 11,email,contact11@example.com,W1,CARD-11,none,C,ingredients,follow-up,pre-E1
+H22,2026-11-12,10:21,Slate Fragrance House,Contact 12,email,contact12@example.com,W1,CARD-12,none,C,fragrance-house,follow-up,pre-E1
+H23,2026-11-12,10:22,Willow Soap Works,Contact 13,email,contact13@example.com,W1,CARD-13,none,C,brand-home,follow-up,pre-E1
+H24,2026-11-12,10:23,Juniper Extract Co,Contact 14,email,contact14@example.com,W1,CARD-14,none,C,ingredients,follow-up,pre-E1
+S03,2026-11-13,,Orchard Scent Systems,Contact 05,mailed card,contact05@example.com,W2,CARD-05,none,A,scent-marketing,follow-up,pre-E1
+S04,2026-11-16,09:37,Birch Consumer Desk,Support desk,form,support@example.com,W3,CARD-16,canned reply,C,brand-home,first touch,pre-E1
+S05,2026-11-16,16:11,Birch Consumer Desk,Support desk,email,support@example.com,W3,CARD-16,DECLINE (support desk passed),C,brand-home,follow-up,pre-E1
+S06,2026-11-17,11:00,Willow Soap Works,Contact 13,email,contact13@example.com,W3,CARD-13,none,C,brand-home,follow-up,pre-E1
+S07,2026-11-18,11:00,Northwind Plug-In Co,Contact 01,email,contact01@example.com,W3,CARD-01,auto-reply (out of office),A,device-maker,first touch,pre-E1
+S08,2026-11-26,14:18,Northwind Plug-In Co,Contact 01,email,contact01@example.com,FU1,CARD-01,none,A,device-maker,follow-up,FU1
+S09,2026-11-26,14:18,Orchard Scent Systems,Contact 05,email,contact05@example.com,FU1,CARD-05,none,A,scent-marketing,follow-up,FU1
+S10,2026-11-26,18:05,Harbor Reed Diffusers,Contact 02,email,contact02@example.com,B2 E1-A,,none,A,device-maker,first touch,E1-A
+S11,2026-11-26,18:05,Lumen Botanical Home,Contact 03,email,contact03@example.com,B2 E1-B,,none,A,brand-home,first touch,E1-B
+S12,2026-11-26,18:05,Bluebird Home Fragrance,Contact 06,email,contact06@example.com,B2 E1-A,,none,B,brand-home,first touch,E1-A
+S13,2026-11-26,18:05,Granite Supply Ingredients,Contact 11,email,contact11@example.com,B2 E1-B,,none,C,ingredients,follow-up,E1-B
+S14,2026-11-26,18:05,Juniper Extract Co,Contact 14,email,contact14@example.com,B2 E1-B,,BOUNCE: 550 5.4.1 recipient address rejected,C,ingredients,follow-up,E1-B
+S15,2026-11-26,20:20,Slate Fragrance House,Contact 12,email,contact12@example.com,B3 E1-A,,none,C,fragrance-house,follow-up,E1-A
+S16,2026-11-26,20:20,Fern Refill Studio,Contact 08,email,contact08@example.com,B3 E1-B,,none,B,device-maker,first touch,E1-B
