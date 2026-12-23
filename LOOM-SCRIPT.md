@@ -1,96 +1,66 @@
-# Loom script: Curie GTM system (2:45 to 2:55)
+# Loom script: Curie GTM system (2:50)
 
-Spoken lines are in quotes. Stage directions are in brackets. Times are targets; read at a normal pace.
+Spoken lines are in quotes. Stage directions are in brackets. Total runtime is **2:50** (~155–160 words per minute—calm, clear, never rushed).
 
-## Screen prep (do this before recording)
+## Screen prep (if recording live)
 
-Clear the terminal (`clear`) and set a large font. Open these four tabs or windows, in this order:
+Open these four views in order (or record voiceover directly against the pre-rendered silent 1080p MP4):
 
-| # | Tab / window | Ready state |
+| # | View | Ready state |
 |---|---|---|
-| 1 | README.md rendered (GitHub preview or editor preview) | Scrolled to the results table at the top |
-| 2 | ARCHITECTURE.md rendered | Scrolled to the 11-stage Mermaid diagram |
-| 3 | Terminal in the repo root | Run `python3 demo.py` and stop at the opening prompt (press **Enter** once per beat; zero typing on camera) |
-| 4 | Out folder: `out/traceability.md` and `docs/BOUNCE-POSTMORTEM.md` | Traceability from the "fixed" run (0 conflicts) |
+| 1 | `visuals/architecture.html` & `visuals/front_of_funnel.html` | Full-screen 1080p browser tab |
+| 2 | Terminal in repo root | Run `python3 demo.py` (3 core beats on Enter; zero typing on camera) |
+| 3 | `docs/GTM-BRAIN.md` | Scrolled to the `F-09 -> PR3 -> verify_email.py` loop |
+| 4 | `visuals/funnel_dashboard.html` | Full-screen 1080p production dashboard |
 
-`demo.py` runs these 6 beats in order on each Enter press (and prints the exact command before running it):
+`demo.py` runs the **3 core terminal beats** on one Enter press each (use `--all-steps` for the extended 6-beat sequence):
 
 1. `python3 tools/check_draft.py sample_data/drafts/draft_fail.md`
-2. `python3 tools/check_draft.py sample_data/drafts/draft_pass.md`
-3. `python3 tools/validate.py`
-4. `python3 verify_email.py --offline contact01@example.com contact14@example.com`
-5. `python3 build_metrics.py`
-6. `python3 build_metrics.py --linear sample_data/snapshots/linear_sample_fixed.json`
+2. `python3 verify_email.py --offline contact01@example.com contact14@example.com`
+3. `python3 build_metrics.py` then `python3 build_metrics.py --linear sample_data/snapshots/linear_sample_fixed.json`
 
-Use `python3 demo.py --step N` if you ever want to re-run a single beat.
+---
 
-Before recording, run `python3 build_metrics.py --linear sample_data/snapshots/linear_sample_fixed.json` once so `out/traceability.md` shows 0 conflicts, then `clear`.
+## Script (2:50 total)
 
-## Script
+### 0:00 – 0:22 · Architecture Hero
 
-### 0:00 to 0:25: Hook and live numbers (tab 1: README)
+[Show `visuals/architecture.html` — 3-way split diagram.]
 
-[Tab 1, results table on screen.]
+"AI agents draft. Code decides what's allowed out. I approve every message. Here's proof it works. I built this go-to-market system for Curie, a patent-pending piezoelectric essential-oil diffuser. Instead of a fragile prompt chain, it splits three jobs: LLMs research and draft, deterministic Python gates enforce every rule, and a human approves each exact email."
 
-"I built the go-to-market system for Curie, a patent-pending piezoelectric essential-oil diffuser from a solo inventor. It's a small, careful outreach system: 80 logged acts, 63 emails, 54 companies, a 1.6 percent bounce rate, zero complaints, and zero conflicts between the outreach log and the CRM. And it has a 22-row golden test set that checks the scoring rules every time they change."
+### 0:22 – 0:42 · Front-of-Funnel Flow (1 Anonymized Company)
 
-[Point at the last row.]
+[Show `visuals/front_of_funnel.html` — `Northwind Plug-In Co` flowing left-to-right.]
 
-"It's also honest: two human replies, both declines. The system works. The message hasn't earned a yes yet, and I'll come back to that."
+"Here's how one company enters the funnel. Research answers three yes-or-no fit questions with source URLs—so Bucket A is calculated, never typed. Readiness sits in a separate 90-day signal column and never blends into fit. Before contact, we read the company's idea-intake policy, enrich work emails via Clay—26 verified in production, zero Apollo credits spent—verify MX and bounce history, and track state in Linear."
 
-### 0:25 to 1:08: Architecture and live guardrail demo (tab 2, then tab 3)
+### 0:42 – 1:07 · Live Terminal Beat 1/3: Deterministic Draft Gate
 
-[Tab 2, 11-stage diagram.]
+[Terminal — Press Enter for Beat 1/3: `check_draft.py` on `draft_fail.md`, then show pass banner for `draft_pass.md`.]
 
-"The design splits three jobs. Language-model agents do research and drafting. Plain code makes every pass-or-fail decision that can be checked exactly. And a human approves each exact message. Nothing here sends on its own."
+"Now watch the guardrail catch a bad draft live. Twelve mechanical failures in one pass: the company is Bucket C, it isn't on the release list, the contact check is stale, the copy makes a wellness claim and mentions price, and the signature is missing an opt-out and postal address. Fix those rules, and the draft passes with zero failures. The model can write whatever it wants—the code decides what's allowed out."
 
-[Tab 3. Press Enter — Beat 1/6: check_draft on draft_fail.]
+### 1:07 – 1:32 · GTM Brain Loop + Live Terminal Beat 2/3: Bounce Gate
 
-"Here's a draft that shouldn't go out. The checker fails it twelve times: the company is bucket C, it isn't on the release list, the contact check is stale, it makes a wellness claim and mentions price, and the signature has no postal address or opt-out line."
+[Show `docs/GTM-BRAIN.md` (`F-09 -> PR3 -> verify_email.py`), then Terminal Beat 2/3: `verify_email.py`.]
 
-[Press Enter — Beat 2/6: check_draft on draft_pass.]
+"The whole system runs on a versioned GTM brain—principles, failure logs, pre-mortems, and a writeback loop so it never repeats a mistake. When one email hard-bounced with a 550 5.4.1, we logged failure F-09, wrote rule PR3—a printed email plus live MX is not a verified mailbox—and turned it into this permanent Python gate that catches prior bounces before any send."
 
-"The corrected draft passes. One warning stays, because this address has been contacted before, and a follow-up is allowed only if it was released. The model can write whatever it likes. The gate decides."
+### 1:32 – 2:00 · Golden Eval Set & Hygiene Card
 
-### 1:08 to 1:55: Golden set, the bounce, and the GTM brain (tab 3, then tab 4)
+[Show `validate.py` 22/22 golden eval card.]
 
-[Press Enter — Beat 3/6: validate.py.]
+"Scoring rules are pinned by a 22-row golden regression set derived from real rulings and outcomes. Every time the rubric changes, `validate.py` recomputes every bucket from scratch and runs all 22 tests. And look at the honesty check: it explicitly flags vacuous rows—five in this sample, six in production—that only pass because the company is absent from the sort, so we never mistake an empty test for proof."
 
-"Fit comes from three yes-or-no questions, and the bucket is calculated, never typed. Readiness is a separate column and never gets mixed into fit. This validator recomputes every bucket and reruns the 22-row golden set: 22 of 22 pass. It also flags five that pass only because the company is absent, so they prove nothing."
+### 2:00 – 2:28 · Live Terminal Beat 3/3: Reconciler + Production Dashboard
 
-[Press Enter — Beat 4/6: verify_email. Then tab 4, bounce postmortem.]
+[Terminal Beat 3/3: `build_metrics.py` (3 conflicts -> 0), then `visuals/funnel_dashboard.html`.]
 
-"One hard bounce, a 550 5.4.1. The address was printed on the company's own site and the domain had live mail records, so we trusted it. Lesson PR3: a printed email plus live MX is not a verified mailbox."
+"Finally, CRM hygiene. Here's the read-only, idempotent reconciler catching three planted Linear mismatches—missing state updates, overdue dates, and a decline still marked Replied—and dropping them to zero after fixes. In production, that took Linear from 52 sync conflicts to zero across 80 logged acts, 63 emails, 54 companies, a 1.6 percent bounce rate, and zero spam complaints."
 
-"It didn't stay a note. It went into the GTM brain, my versioned knowledge base of principles, failure logs, pre-mortems and a writeback loop: logged as failure F-09, written up as lesson PR3, and turned into this permanent Python check, so the mistake can't repeat. The checker never says verified, it flags earlier bounces, and the source must be reopened on drafting day."
+### 2:28 – 2:50 · Close, Honest Numbers & Next Iteration
 
-### 1:55 to 2:30: Funnel metrics and the reconciler (tab 3, then tab 4)
+[Show Closing Summary card with `E1-A` / `E1-B` arms and repo link.]
 
-[Press Enter — Beat 5/6: build_metrics on the default snapshot.]
-
-"This builds the funnel from the act log and compares it with a CRM snapshot. In this sample it finds three planted conflicts: a card that was contacted but still says 'to reach', a stale overdue date, and a decline that isn't closed."
-
-[Press Enter — Beat 6/6: build_metrics with the fixed snapshot. Then tab 4, traceability.]
-
-"After the fixes, zero. The reconciler only reads. It never writes to the CRM, so running it twice gives the same answer. In production it went from 52 conflicts to zero, and almost all of that was missing card IDs, not lost outreach."
-
-### 2:30 to 2:50: Next iteration (tab 1)
-
-[Tab 1.]
-
-"Next, I'm working on positive replies. I'll change one thing at a time in the opening line and the hook, log how much each draft gets edited, and read the reasons behind replies, not just the count. Small numbers stay directional until there are enough sends."
-
-[If asked about the inbox, off camera: we kept the inventor's established personal mailbox. At under ten one-to-one sends a day, an aged inbox with history beats a new domain (principle P-DEL-06).]
-
-"Thanks for watching."
-
-## Timing check
-
-| Beat | Target length |
-|---|---|
-| Hook and numbers | 25 s |
-| Architecture and demo | 43 s |
-| Golden set, bounce and GTM brain | 47 s |
-| Funnel and reconciler | 35 s |
-| Next iteration and close | 20 s |
-| **Total** | **2:50** |
+"The honest part: two human replies so far, both declines, zero positive yet. Under rule P-MET-02, 20 sends per arm across E1-A and E1-B isn't enough to declare a winner, so the next wave changes one hook variable at a time on released A accounts. And at under ten targeted emails a day, I kept an aged inbox for threading—at SaaS scale, I'd isolate secondary domains with warm-up. The sanitized repo is linked below."

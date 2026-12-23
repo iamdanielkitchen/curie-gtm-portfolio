@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1920" height="1080" fill="url(#bgGrad3)"/>
+
+  <!-- Header -->
+  <rect x="64" y="42" width="320" height="36" rx="18" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="224" y="66" fill="#34d399" font-size="16" font-weight="700" text-anchor="middle" letter-spacing="1.2">PRODUCTION FUNNEL &amp; HYGIENE</text>
+  <text x="1856" y="66" fill="#94a3b8" font-size="18" font-weight="600" text-anchor="end">Real Aggregates · Nov 9 – Nov 26, 2026 · 0 PII</text>
+
+  <text x="64" y="132" fill="#f8fafc" font-size="44" font-weight="800" letter-spacing="-0.8">Curie GTM System — Live Production Scorecard</text>
+
+  <!-- TOP KPI STRIP (6 Cards) -->
+  <!-- Card 1 -->
+  <rect x="64" y="168" width="280" height="136" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="90" y="206" fill="#94a3b8" font-size="17" font-weight="600">OUTREACH ACTS</text>
+  <text x="90" y="264" fill="#38bdf8" font-size="52" font-weight="800">80</text>
+  <text x="90" y="292" fill="#cbd5e1" font-size="16">63 emails · 54 companies</text>
+
+  <!-- Card 2 -->
+  <rect x="366" y="168" width="280" height="136" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="392" y="206" fill="#94a3b8" font-size="17" font-weight="600">HARD BOUNCE RATE</text>
+  <text x="392" y="264" fill="#34d399" font-size="52" font-weight="800">1.6%</text>
+  <text x="392" y="292" fill="#cbd5e1" font-size="16">1 of 63 (drove F-09 -&gt; PR3)</text>
+
+  <!-- Card 3 -->
+  <rect x="668" y="168" width="280" height="136" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="694" y="206" fill="#94a3b8" font-size="17" font-weight="600">SPAM COMPLAINTS</text>
+  <text x="694" y="264" fill="#34d399" font-size="52" font-weight="800">0%</text>
+  <text x="694" y="292" fill="#cbd5e1" font-size="16">Hard ceiling: &lt; 0.1%</text>
+
+  <!-- Card 4 -->
+  <rect x="970" y="168" width="280" height="136" rx="16" fill="#111827" stroke="#10b981" stroke-width="2"/>
+  <text x="996" y="206" fill="#94a3b8" font-size="17" font-weight="600">CRM SYNC CONFLICTS</text>
+  <text x="996" y="264" fill="#34d399" font-size="52" font-weight="800">0</text>
+  <text x="996" y="292" fill="#6ee7b7" font-size="16" font-weight="600">Down from 52 (read-only)</text>
+
+  <!-- Card 5 -->
+  <rect x="1272" y="168" width="280" height="136" rx="16" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="1298" y="206" fill="#94a3b8" font-size="17" font-weight="600">GOLDEN EVAL SET</text>
+  <text x="1298" y="264" fill="#a78bfa" font-size="52" font-weight="800">22/22</text>
+  <text x="1298" y="292" fill="#cbd5e1" font-size="16">Vacuous rows disclosed</text>
+
+  <!-- Card 6 -->
+  <rect x="1574" y="168" width="282" height="136" rx="16" fill="#111827" stroke="#f59e0b" stroke-width="2"/>
+  <text x="1600" y="206" fill="#94a3b8" font-size="17" font-weight="600">HUMAN REPLIES</text>
+  <text x="1600" y="264" fill="#fbbf24" font-size="52" font-weight="800">2 / 0+</text>
+  <text x="1600" y="292" fill="#fde68a" font-size="16">2 declines · 0 positive yet</text>
+
+  <!-- MAIN 3 PANELS -->
+  <!-- PANEL 1: FUNNEL CONVERSION -->
+  <rect x="64" y="336" width="580" height="680" rx="20" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="96" y="384" fill="#f8fafc" font-size="25" font-weight="800">Production Outreach Funnel</text>
+  <text x="96" y="416" fill="#94a3b8" font-size="18">Every step logged in metrics.csv &amp; Linear</text>
+
+  <!-- Bar 1: 80 Acts -->
+  <text x="96" y="476" fill="#e2e8f0" font-size="19" font-weight="600">Logged Outreach Acts</text>
+  <text x="612" y="476" fill="#38bdf8" font-size="21" font-weight="800" text-anchor="end">80</text>
+  <rect x="96" y="488" width="516" height="34" rx="8" fill="#1e293b"/>
+  <rect x="96" y="488" width="516" height="34" rx="8" fill="#0284c7"/>
+
+  <!-- Bar 2: 63 Emails -->
+  <text x="96" y="572" fill="#e2e8f0" font-size="19" font-weight="600">Emails Sent (26 enriched via Clay)</text>
+  <text x="612" y="572" fill="#38bdf8" font-size="21" font-weight="800" text-anchor="end">63</text>
+  <rect x="96" y="584" width="516" height="34" rx="8" fill="#1e293b"/>
+  <rect x="96" y="584" width="406" height="34" rx="8" fill="#0ea5e9"/>
+
+  <!-- Bar 3: 54 Companies -->
+  <text x="96" y="668" fill="#e2e8f0" font-size="19" font-weight="600">Unique Companies Contacted</text>
+  <text x="612" y="668" fill="#34d399" font-size="21" font-weight="800" text-anchor="end">54</text>
+  <rect x="96" y="680" width="516" height="34" rx="8" fill="#1e293b"/>
+  <rect x="96" y="680" width="348" height="34" rx="8" fill="#10b981"/>
+
+  <!-- Bar 4: 2 Human Replies -->
+  <text x="96" y="764" fill="#e2e8f0" font-size="19" font-weight="600">Human Replies (both declines)</text>
+  <text x="612" y="764" fill="#fbbf24" font-size="21" font-weight="800" text-anchor="end">2</text>
+  <rect x="96" y="776" width="516" height="34" rx="8" fill="#1e293b"/>
+  <rect x="96" y="776" width="24" height="34" rx="8" fill="#f59e0b"/>
+
+  <!-- Bar 5: 0 Positive -->
+  <text x="96" y="860" fill="#e2e8f0" font-size="19" font-weight="600">Positive Replies (next wave target)</text>
+  <text x="612" y="860" fill="#94a3b8" font-size="21" font-weight="800" text-anchor="end">0</text>
+  <rect x="96" y="872" width="516" height="34" rx="8" fill="#1e293b"/>
+
+  <rect x="96" y="932" width="516" height="56" rx="12" fill="#1e293b" stroke="#475569"/>
+  <text x="118" y="966" fill="#cbd5e1" font-size="17">Honest takeaway: <tspan fill="#f8fafc" font-weight="700">Engine is solid; now iterating hook.</tspan></text>
+
+  <!-- PANEL 2: FIT vs READINESS (P-SCORE-01) -->
+  <rect x="670" y="336" width="580" height="680" rx="20" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="702" y="384" fill="#f8fafc" font-size="25" font-weight="800">Fit vs. Readiness (P-SCORE-01)</text>
+  <text x="702" y="416" fill="#94a3b8" font-size="18">Strictly separated — 98-company universe</text>
+
+  <!-- Bucket A -->
+  <rect x="702" y="448" width="516" height="84" rx="12" fill="#064e3b" opacity="0.55" stroke="#10b981"/>
+  <text x="726" y="484" fill="#6ee7b7" font-size="22" font-weight="800">Bucket A · Real Buyer</text>
+  <text x="1194" y="484" fill="#34d399" font-size="28" font-weight="800" text-anchor="end">13</text>
+  <text x="726" y="514" fill="#a7f3d0" font-size="16">Yes on Q1 + Q2 + Q3 · Eligible for release</text>
+
+  <!-- Bucket B -->
+  <rect x="702" y="548" width="516" height="84" rx="12" fill="#451a03" opacity="0.55" stroke="#f59e0b"/>
+  <text x="726" y="584" fill="#fde68a" font-size="22" font-weight="800">Bucket B · Named Check</text>
+  <text x="1194" y="584" fill="#fbbf24" font-size="28" font-weight="800" text-anchor="end">16</text>
+  <text x="726" y="614" fill="#fef3c7" font-size="16">Unknown = research, never a guess · Held until cleared</text>
+
+  <!-- Bucket C -->
+  <rect x="702" y="648" width="516" height="84" rx="12" fill="#1e293b" stroke="#475569"/>
+  <text x="726" y="684" fill="#cbd5e1" font-size="22" font-weight="800">Bucket C · Off-Target (Blocked)</text>
+  <text x="1194" y="684" fill="#94a3b8" font-size="28" font-weight="800" text-anchor="end">69</text>
+  <text x="726" y="714" fill="#94a3b8" font-size="16">Hard-blocked by check_draft.py &amp; preflight.py</text>
+
+  <!-- Separate Readiness Box -->
+  <rect x="702" y="762" width="516" height="106" rx="14" fill="#1e293b" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="726" y="798" fill="#c4b5fd" font-size="20" font-weight="800">Separate Column: Readiness Signal</text>
+  <text x="726" y="828" fill="#cbd5e1" font-size="17">• Dated 90-day product launch, M&amp;A, or hiring event</text>
+  <text x="726" y="854" fill="#cbd5e1" font-size="17">• Tiebreak order inside a bucket — never boosts C to A</text>
+
+  <!-- Eval Box -->
+  <rect x="702" y="886" width="516" height="102" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="726" y="922" fill="#7dd3fc" font-size="20" font-weight="800">Eval Hygiene (P-SCORE-05): 22/22 Golden</text>
+  <text x="726" y="952" fill="#cbd5e1" font-size="17">Explicitly flags vacuous rows (6 in prod / 5 in sample)</text>
+  <text x="726" y="976" fill="#94a3b8" font-size="16">Absent companies are disclosed, never counted as proof</text>
+
+  <!-- PANEL 3: EXPERIMENT ARMS (P-MET-02) -->
+  <rect x="1276" y="336" width="580" height="680" rx="20" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+  <text x="1308" y="384" fill="#f8fafc" font-size="25" font-weight="800">Tagged Experiment Arms</text>
+  <text x="1308" y="416" fill="#94a3b8" font-size="18">Every act tagged by fit_bucket, segment &amp; arm</text>
+
+  <!-- E1-A -->
+  <text x="1308" y="476" fill="#e2e8f0" font-size="19" font-weight="700" font-family="'DejaVu Sans Mono', monospace">E1-A</text>
+  <text x="1824" y="476" fill="#38bdf8" font-size="20" font-weight="800" text-anchor="end">20 acts (1 decline)</text>
+  <rect x="1308" y="488" width="516" height="32" rx="8" fill="#1e293b"/>
+  <rect x="1308" y="488" width="312" height="32" rx="8" fill="#0284c7"/>
+
+  <!-- E1-B -->
+  <text x="1308" y="564" fill="#e2e8f0" font-size="19" font-weight="700" font-family="'DejaVu Sans Mono', monospace">E1-B</text>
+  <text x="1824" y="564" fill="#38bdf8" font-size="20" font-weight="800" text-anchor="end">20 acts (0 replies)</text>
+  <rect x="1308" y="576" width="516" height="32" rx="8" fill="#1e293b"/>
+  <rect x="1308" y="576" width="312" height="32" rx="8" fill="#38bdf8"/>
+
+  <!-- pre-E1 -->
+  <text x="1308" y="652" fill="#e2e8f0" font-size="19" font-weight="700" font-family="'DejaVu Sans Mono', monospace">pre-E1</text>
+  <text x="1824" y="652" fill="#a78bfa" font-size="20" font-weight="800" text-anchor="end">33 acts (1 decline)</text>
+  <rect x="1308" y="664" width="516" height="32" rx="8" fill="#1e293b"/>
+  <rect x="1308" y="664" width="516" height="32" rx="8" fill="#7c3aed"/>
+
+  <!-- FU1 -->
+  <text x="1308" y="740" fill="#e2e8f0" font-size="19" font-weight="700" font-family="'DejaVu Sans Mono', monospace">FU1</text>
+  <text x="1824" y="740" fill="#34d399" font-size="20" font-weight="800" text-anchor="end">7 follow-up acts</text>
+  <rect x="1308" y="752" width="516" height="32" rx="8" fill="#1e293b"/>
+  <rect x="1308" y="752" width="110" height="32" rx="8" fill="#10b981"/>
+
+  <!-- Statistical Discipline Callout -->
+  <rect x="1308" y="818" width="516" height="170" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="1332" y="856" fill="#fbbf24" font-size="20" font-weight="800">Sample-Size Discipline (P-MET-02 / PR6)</text>
+  <text x="1332" y="890" fill="#e2e8f0" font-size="17">• No winner called under 20 sends per arm</text>
+  <text x="1332" y="920" fill="#e2e8f0" font-size="17">• True A/B significance needs ~550/arm</text>
+  <text x="1332" y="950" fill="#e2e8f0" font-size="17">• Next wave: change 1 hook variable at a time</text>
+  <text x="1332" y="976" fill="#94a3b8" font-size="16">  on released Bucket A accounts</text>
+</svg>
